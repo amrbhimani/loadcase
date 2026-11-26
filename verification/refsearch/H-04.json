@@ -1,0 +1,482 @@
+{
+ "best": [
+  35.216,
+  "central_tapered_rib",
+  {
+   "h0": 36.6,
+   "tr": 1.6
+  }
+ ],
+ "log": [
+  {
+   "ref": "central_tapered_rib",
+   "params": {
+    "h0": 56.0,
+    "tr": 1.6
+   },
+   "pass": true,
+   "mass": 37.951,
+   "failed": []
+  },
+  {
+   "ref": "central_tapered_rib",
+   "params": {
+    "h0": 10.0,
+    "tr": 1.6
+   },
+   "pass": false,
+   "mass": 31.466,
+   "failed": [
+    "physics:deflection:front edge",
+    "physics:bending_tension",
+    "physics:bending_compression"
+   ]
+  },
+  {
+   "ref": "central_tapered_rib",
+   "params": {
+    "h0": 33.0,
+    "tr": 1.6
+   },
+   "pass": false,
+   "mass": 34.709,
+   "failed": [
+    "physics:deflection:front edge",
+    "physics:bending_compression"
+   ]
+  },
+  {
+   "ref": "central_tapered_rib",
+   "params": {
+    "h0": 44.5,
+    "tr": 1.6
+   },
+   "pass": true,
+   "mass": 36.33,
+   "failed": []
+  },
+  {
+   "ref": "central_tapered_rib",
+   "params": {
+    "h0": 38.75,
+    "tr": 1.6
+   },
+   "pass": true,
+   "mass": 35.519,
+   "failed": []
+  },
+  {
+   "ref": "central_tapered_rib",
+   "params": {
+    "h0": 35.875,
+    "tr": 1.6
+   },
+   "pass": false,
+   "mass": 35.114,
+   "failed": [
+    "physics:deflection:front edge"
+   ]
+  },
+  {
+   "ref": "central_tapered_rib",
+   "params": {
+    "h0": 37.3125,
+    "tr": 1.6
+   },
+   "pass": true,
+   "mass": 35.317,
+   "failed": []
+  },
+  {
+   "ref": "central_tapered_rib",
+   "params": {
+    "h0": 36.5938,
+    "tr": 1.6
+   },
+   "pass": false,
+   "mass": 35.215,
+   "failed": [
+    "physics:deflection:front edge"
+   ]
+  },
+  {
+   "ref": "central_tapered_rib",
+   "params": {
+    "h0": 36.9531,
+    "tr": 1.6
+   },
+   "pass": true,
+   "mass": 35.266,
+   "failed": []
+  },
+  {
+   "ref": "central_tapered_rib",
+   "params": {
+    "h0": 36.6,
+    "tr": 1.6
+   },
+   "pass": true,
+   "mass": 35.216,
+   "failed": []
+  },
+  {
+   "ref": "central_tapered_rib",
+   "params": {
+    "h0": 56.0,
+    "tr": 2.4
+   },
+   "pass": true,
+   "mass": 41.765,
+   "failed": []
+  },
+  {
+   "ref": "central_tapered_rib",
+   "params": {
+    "h0": 10.0,
+    "tr": 2.4
+   },
+   "pass": false,
+   "mass": 32.038,
+   "failed": [
+    "physics:deflection:front edge",
+    "physics:bending_tension",
+    "physics:bending_compression"
+   ]
+  },
+  {
+   "ref": "central_tapered_rib",
+   "params": {
+    "h0": 33.0,
+    "tr": 2.4
+   },
+   "pass": true,
+   "mass": 36.901,
+   "failed": []
+  },
+  {
+   "ref": "central_tapered_rib",
+   "params": {
+    "h0": 21.5,
+    "tr": 2.4
+   },
+   "pass": false,
+   "mass": 34.47,
+   "failed": [
+    "physics:deflection:front edge",
+    "physics:bending_compression"
+   ]
+  },
+  {
+   "ref": "central_tapered_rib",
+   "params": {
+    "h0": 27.25,
+    "tr": 2.4
+   },
+   "pass": false,
+   "mass": 35.685,
+   "failed": [
+    "physics:deflection:front edge"
+   ]
+  },
+  {
+   "ref": "central_tapered_rib",
+   "params": {
+    "h0": 30.125,
+    "tr": 2.4
+   },
+   "pass": false,
+   "mass": 36.293,
+   "failed": [
+    "physics:deflection:front edge"
+   ]
+  },
+  {
+   "ref": "central_tapered_rib",
+   "params": {
+    "h0": 31.5625,
+    "tr": 2.4
+   },
+   "pass": false,
+   "mass": 36.597,
+   "failed": [
+    "physics:deflection:front edge"
+   ]
+  },
+  {
+   "ref": "central_tapered_rib",
+   "params": {
+    "h0": 32.2812,
+    "tr": 2.4
+   },
+   "pass": true,
+   "mass": 36.749,
+   "failed": []
+  },
+  {
+   "ref": "central_tapered_rib",
+   "params": {
+    "h0": 31.9219,
+    "tr": 2.4
+   },
+   "pass": false,
+   "mass": 36.673,
+   "failed": [
+    "physics:deflection:front edge"
+   ]
+  },
+  {
+   "ref": "central_tapered_rib",
+   "params": {
+    "h0": 31.95,
+    "tr": 2.4
+   },
+   "pass": false,
+   "mass": 36.679,
+   "failed": [
+    "physics:deflection:front edge"
+   ]
+  },
+  {
+   "ref": "central_tapered_rib",
+   "params": {
+    "h0": 32.0,
+    "tr": 2.4
+   },
+   "pass": false,
+   "mass": 36.69,
+   "failed": [
+    "physics:deflection:front edge"
+   ]
+  },
+  {
+   "ref": "central_tapered_rib",
+   "params": {
+    "h0": 32.05,
+    "tr": 2.4
+   },
+   "pass": false,
+   "mass": 36.7,
+   "failed": [
+    "physics:deflection:front edge"
+   ]
+  },
+  {
+   "ref": "central_tapered_rib",
+   "params": {
+    "h0": 32.1,
+    "tr": 2.4
+   },
+   "pass": false,
+   "mass": 36.711,
+   "failed": [
+    "physics:deflection:front edge"
+   ]
+  },
+  {
+   "ref": "central_tapered_rib",
+   "params": {
+    "h0": 32.15,
+    "tr": 2.4
+   },
+   "pass": true,
+   "mass": 36.722,
+   "failed": []
+  },
+  {
+   "ref": "central_tapered_rib",
+   "params": {
+    "h0": 56.0,
+    "tr": 3.2
+   },
+   "pass": true,
+   "mass": 45.579,
+   "failed": []
+  },
+  {
+   "ref": "central_tapered_rib",
+   "params": {
+    "h0": 10.0,
+    "tr": 3.2
+   },
+   "pass": false,
+   "mass": 32.609,
+   "failed": [
+    "physics:deflection:front edge",
+    "physics:bending_tension",
+    "physics:bending_compression"
+   ]
+  },
+  {
+   "ref": "central_tapered_rib",
+   "params": {
+    "h0": 33.0,
+    "tr": 3.2
+   },
+   "pass": true,
+   "mass": 39.094,
+   "failed": []
+  },
+  {
+   "ref": "central_tapered_rib",
+   "params": {
+    "h0": 21.5,
+    "tr": 3.2
+   },
+   "pass": false,
+   "mass": 35.852,
+   "failed": [
+    "physics:deflection:front edge"
+   ]
+  },
+  {
+   "ref": "central_tapered_rib",
+   "params": {
+    "h0": 27.25,
+    "tr": 3.2
+   },
+   "pass": false,
+   "mass": 37.473,
+   "failed": [
+    "physics:deflection:front edge"
+   ]
+  },
+  {
+   "ref": "central_tapered_rib",
+   "params": {
+    "h0": 30.125,
+    "tr": 3.2
+   },
+   "pass": true,
+   "mass": 38.284,
+   "failed": []
+  },
+  {
+   "ref": "central_tapered_rib",
+   "params": {
+    "h0": 28.6875,
+    "tr": 3.2
+   },
+   "pass": false,
+   "mass": 37.878,
+   "failed": [
+    "physics:deflection:front edge"
+   ]
+  },
+  {
+   "ref": "central_tapered_rib",
+   "params": {
+    "h0": 29.4062,
+    "tr": 3.2
+   },
+   "pass": true,
+   "mass": 38.081,
+   "failed": []
+  },
+  {
+   "ref": "central_tapered_rib",
+   "params": {
+    "h0": 29.0469,
+    "tr": 3.2
+   },
+   "pass": false,
+   "mass": 37.98,
+   "failed": [
+    "physics:deflection:front edge"
+   ]
+  },
+  {
+   "ref": "central_tapered_rib",
+   "params": {
+    "h0": 29.05,
+    "tr": 3.2
+   },
+   "pass": false,
+   "mass": 37.98,
+   "failed": [
+    "physics:deflection:front edge"
+   ]
+  },
+  {
+   "ref": "central_tapered_rib",
+   "params": {
+    "h0": 29.1,
+    "tr": 3.2
+   },
+   "pass": false,
+   "mass": 37.995,
+   "failed": [
+    "physics:deflection:front edge"
+   ]
+  },
+  {
+   "ref": "central_tapered_rib",
+   "params": {
+    "h0": 29.15,
+    "tr": 3.2
+   },
+   "pass": false,
+   "mass": 38.009,
+   "failed": [
+    "physics:deflection:front edge"
+   ]
+  },
+  {
+   "ref": "central_tapered_rib",
+   "params": {
+    "h0": 29.2,
+    "tr": 3.2
+   },
+   "pass": false,
+   "mass": 38.023,
+   "failed": [
+    "physics:deflection:front edge"
+   ]
+  },
+  {
+   "ref": "central_tapered_rib",
+   "params": {
+    "h0": 29.25,
+    "tr": 3.2
+   },
+   "pass": false,
+   "mass": 38.037,
+   "failed": [
+    "physics:deflection:front edge"
+   ]
+  },
+  {
+   "ref": "central_tapered_rib",
+   "params": {
+    "h0": 29.3,
+    "tr": 3.2
+   },
+   "pass": false,
+   "mass": 38.051,
+   "failed": [
+    "physics:deflection:front edge"
+   ]
+  },
+  {
+   "ref": "central_tapered_rib",
+   "params": {
+    "h0": 29.35,
+    "tr": 3.2
+   },
+   "pass": false,
+   "mass": 38.065,
+   "failed": [
+    "physics:deflection:front edge"
+   ]
+  },
+  {
+   "ref": "central_tapered_rib",
+   "params": {
+    "h0": 29.4,
+    "tr": 3.2
+   },
+   "pass": true,
+   "mass": 38.079,
+   "failed": []
+  }
+ ]
+}

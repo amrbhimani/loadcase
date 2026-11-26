@@ -1,0 +1,420 @@
+{
+ "best": [
+  10.315,
+  "side_printed_profile",
+  {
+   "h0": 10.35,
+   "b": 10.0,
+   "h1": 7.0
+  }
+ ],
+ "log": [
+  {
+   "ref": "side_printed_profile",
+   "params": {
+    "h0": 17.5,
+    "b": 10.0,
+    "h1": 7.0
+   },
+   "pass": true,
+   "mass": 12.842,
+   "failed": []
+  },
+  {
+   "ref": "side_printed_profile",
+   "params": {
+    "h0": 6.0,
+    "b": 10.0,
+    "h1": 7.0
+   },
+   "pass": false,
+   "mass": 8.778,
+   "failed": [
+    "physics:deflection:loop",
+    "physics:bending_tension",
+    "physics:bending_compression"
+   ]
+  },
+  {
+   "ref": "side_printed_profile",
+   "params": {
+    "h0": 11.75,
+    "b": 10.0,
+    "h1": 7.0
+   },
+   "pass": true,
+   "mass": 10.81,
+   "failed": []
+  },
+  {
+   "ref": "side_printed_profile",
+   "params": {
+    "h0": 8.875,
+    "b": 10.0,
+    "h1": 7.0
+   },
+   "pass": false,
+   "mass": 9.794,
+   "failed": [
+    "physics:bending_tension",
+    "physics:bending_compression"
+   ]
+  },
+  {
+   "ref": "side_printed_profile",
+   "params": {
+    "h0": 10.3125,
+    "b": 10.0,
+    "h1": 7.0
+   },
+   "pass": true,
+   "mass": 10.302,
+   "failed": []
+  },
+  {
+   "ref": "side_printed_profile",
+   "params": {
+    "h0": 9.5938,
+    "b": 10.0,
+    "h1": 7.0
+   },
+   "pass": false,
+   "mass": 10.048,
+   "failed": [
+    "physics:bending_tension"
+   ]
+  },
+  {
+   "ref": "side_printed_profile",
+   "params": {
+    "h0": 9.9531,
+    "b": 10.0,
+    "h1": 7.0
+   },
+   "pass": false,
+   "mass": 10.175,
+   "failed": [
+    "physics:bending_tension"
+   ]
+  },
+  {
+   "ref": "side_printed_profile",
+   "params": {
+    "h0": 10.1328,
+    "b": 10.0,
+    "h1": 7.0
+   },
+   "pass": false,
+   "mass": 10.238,
+   "failed": [
+    "physics:bending_tension"
+   ]
+  },
+  {
+   "ref": "side_printed_profile",
+   "params": {
+    "h0": 10.2227,
+    "b": 10.0,
+    "h1": 7.0
+   },
+   "pass": false,
+   "mass": 10.27,
+   "failed": [
+    "physics:bending_tension"
+   ]
+  },
+  {
+   "ref": "side_printed_profile",
+   "params": {
+    "h0": 10.25,
+    "b": 10.0,
+    "h1": 7.0
+   },
+   "pass": false,
+   "mass": 10.28,
+   "failed": [
+    "physics:bending_tension"
+   ]
+  },
+  {
+   "ref": "side_printed_profile",
+   "params": {
+    "h0": 10.3,
+    "b": 10.0,
+    "h1": 7.0
+   },
+   "pass": false,
+   "mass": 10.297,
+   "failed": [
+    "physics:bending_tension"
+   ]
+  },
+  {
+   "ref": "side_printed_profile",
+   "params": {
+    "h0": 10.35,
+    "b": 10.0,
+    "h1": 7.0
+   },
+   "pass": true,
+   "mass": 10.315,
+   "failed": []
+  },
+  {
+   "ref": "side_printed_profile",
+   "params": {
+    "h0": 17.5,
+    "b": 14.0,
+    "h1": 7.0
+   },
+   "pass": true,
+   "mass": 18.061,
+   "failed": []
+  },
+  {
+   "ref": "side_printed_profile",
+   "params": {
+    "h0": 6.0,
+    "b": 14.0,
+    "h1": 7.0
+   },
+   "pass": false,
+   "mass": 12.371,
+   "failed": [
+    "physics:deflection:loop",
+    "physics:bending_tension",
+    "physics:bending_compression"
+   ]
+  },
+  {
+   "ref": "side_printed_profile",
+   "params": {
+    "h0": 11.75,
+    "b": 14.0,
+    "h1": 7.0
+   },
+   "pass": true,
+   "mass": 15.216,
+   "failed": []
+  },
+  {
+   "ref": "side_printed_profile",
+   "params": {
+    "h0": 8.875,
+    "b": 14.0,
+    "h1": 7.0
+   },
+   "pass": true,
+   "mass": 13.794,
+   "failed": []
+  },
+  {
+   "ref": "side_printed_profile",
+   "params": {
+    "h0": 7.4375,
+    "b": 14.0,
+    "h1": 7.0
+   },
+   "pass": false,
+   "mass": 13.082,
+   "failed": [
+    "physics:bending_tension",
+    "physics:bending_compression"
+   ]
+  },
+  {
+   "ref": "side_printed_profile",
+   "params": {
+    "h0": 8.1562,
+    "b": 14.0,
+    "h1": 7.0
+   },
+   "pass": false,
+   "mass": 13.438,
+   "failed": [
+    "physics:bending_tension"
+   ]
+  },
+  {
+   "ref": "side_printed_profile",
+   "params": {
+    "h0": 8.5156,
+    "b": 14.0,
+    "h1": 7.0
+   },
+   "pass": false,
+   "mass": 13.616,
+   "failed": [
+    "physics:bending_tension"
+   ]
+  },
+  {
+   "ref": "side_printed_profile",
+   "params": {
+    "h0": 8.6953,
+    "b": 14.0,
+    "h1": 7.0
+   },
+   "pass": false,
+   "mass": 13.705,
+   "failed": [
+    "physics:bending_tension"
+   ]
+  },
+  {
+   "ref": "side_printed_profile",
+   "params": {
+    "h0": 8.7852,
+    "b": 14.0,
+    "h1": 7.0
+   },
+   "pass": true,
+   "mass": 13.749,
+   "failed": []
+  },
+  {
+   "ref": "side_printed_profile",
+   "params": {
+    "h0": 8.7,
+    "b": 14.0,
+    "h1": 7.0
+   },
+   "pass": false,
+   "mass": 13.707,
+   "failed": [
+    "physics:bending_tension"
+   ]
+  },
+  {
+   "ref": "side_printed_profile",
+   "params": {
+    "h0": 8.75,
+    "b": 14.0,
+    "h1": 7.0
+   },
+   "pass": true,
+   "mass": 13.732,
+   "failed": []
+  },
+  {
+   "ref": "side_printed_profile",
+   "params": {
+    "h0": 17.5,
+    "b": 20.0,
+    "h1": 7.0
+   },
+   "pass": true,
+   "mass": 25.89,
+   "failed": []
+  },
+  {
+   "ref": "side_printed_profile",
+   "params": {
+    "h0": 6.0,
+    "b": 20.0,
+    "h1": 7.0
+   },
+   "pass": false,
+   "mass": 17.762,
+   "failed": [
+    "physics:bending_tension",
+    "physics:bending_compression",
+    "printability:min_wall"
+   ]
+  },
+  {
+   "ref": "side_printed_profile",
+   "params": {
+    "h0": 11.75,
+    "b": 20.0,
+    "h1": 7.0
+   },
+   "pass": true,
+   "mass": 21.826,
+   "failed": []
+  },
+  {
+   "ref": "side_printed_profile",
+   "params": {
+    "h0": 8.875,
+    "b": 20.0,
+    "h1": 7.0
+   },
+   "pass": true,
+   "mass": 19.794,
+   "failed": []
+  },
+  {
+   "ref": "side_printed_profile",
+   "params": {
+    "h0": 7.4375,
+    "b": 20.0,
+    "h1": 7.0
+   },
+   "pass": true,
+   "mass": 18.778,
+   "failed": []
+  },
+  {
+   "ref": "side_printed_profile",
+   "params": {
+    "h0": 6.7188,
+    "b": 20.0,
+    "h1": 7.0
+   },
+   "pass": false,
+   "mass": 18.27,
+   "failed": [
+    "physics:bending_tension"
+   ]
+  },
+  {
+   "ref": "side_printed_profile",
+   "params": {
+    "h0": 7.0781,
+    "b": 20.0,
+    "h1": 7.0
+   },
+   "pass": false,
+   "mass": 18.524,
+   "failed": [
+    "physics:bending_tension"
+   ]
+  },
+  {
+   "ref": "side_printed_profile",
+   "params": {
+    "h0": 7.2578,
+    "b": 20.0,
+    "h1": 7.0
+   },
+   "pass": false,
+   "mass": 18.651,
+   "failed": [
+    "physics:bending_tension"
+   ]
+  },
+  {
+   "ref": "side_printed_profile",
+   "params": {
+    "h0": 7.3477,
+    "b": 20.0,
+    "h1": 7.0
+   },
+   "pass": true,
+   "mass": 18.714,
+   "failed": []
+  },
+  {
+   "ref": "side_printed_profile",
+   "params": {
+    "h0": 7.3,
+    "b": 20.0,
+    "h1": 7.0
+   },
+   "pass": true,
+   "mass": 18.68,
+   "failed": []
+  }
+ ]
+}

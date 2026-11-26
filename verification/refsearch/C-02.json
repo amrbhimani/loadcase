@@ -1,0 +1,144 @@
+{
+ "best": [
+  2.195,
+  "prismatic_flexure",
+  {
+   "b": 6.95,
+   "t": 2.05
+  }
+ ],
+ "log": [
+  {
+   "ref": "prismatic_flexure",
+   "params": {
+    "b": 10.0,
+    "t": 2.05
+   },
+   "pass": true,
+   "mass": 2.505,
+   "failed": []
+  },
+  {
+   "ref": "prismatic_flexure",
+   "params": {
+    "b": 3.0,
+    "t": 2.05
+   },
+   "pass": false,
+   "mass": 1.793,
+   "failed": [
+    "physics:stiffness"
+   ]
+  },
+  {
+   "ref": "prismatic_flexure",
+   "params": {
+    "b": 6.5,
+    "t": 2.05
+   },
+   "pass": false,
+   "mass": 2.149,
+   "failed": [
+    "physics:stiffness"
+   ]
+  },
+  {
+   "ref": "prismatic_flexure",
+   "params": {
+    "b": 8.25,
+    "t": 2.05
+   },
+   "pass": true,
+   "mass": 2.327,
+   "failed": []
+  },
+  {
+   "ref": "prismatic_flexure",
+   "params": {
+    "b": 7.375,
+    "t": 2.05
+   },
+   "pass": true,
+   "mass": 2.238,
+   "failed": []
+  },
+  {
+   "ref": "prismatic_flexure",
+   "params": {
+    "b": 6.9375,
+    "t": 2.05
+   },
+   "pass": true,
+   "mass": 2.193,
+   "failed": []
+  },
+  {
+   "ref": "prismatic_flexure",
+   "params": {
+    "b": 6.7188,
+    "t": 2.05
+   },
+   "pass": false,
+   "mass": 2.171,
+   "failed": [
+    "physics:stiffness"
+   ]
+  },
+  {
+   "ref": "prismatic_flexure",
+   "params": {
+    "b": 6.8281,
+    "t": 2.05
+   },
+   "pass": false,
+   "mass": 2.182,
+   "failed": [
+    "physics:stiffness"
+   ]
+  },
+  {
+   "ref": "prismatic_flexure",
+   "params": {
+    "b": 6.8828,
+    "t": 2.05
+   },
+   "pass": false,
+   "mass": 2.188,
+   "failed": [
+    "physics:stiffness"
+   ]
+  },
+  {
+   "ref": "prismatic_flexure",
+   "params": {
+    "b": 6.9102,
+    "t": 2.05
+   },
+   "pass": true,
+   "mass": 2.191,
+   "failed": []
+  },
+  {
+   "ref": "prismatic_flexure",
+   "params": {
+    "b": 6.9,
+    "t": 2.05
+   },
+   "pass": false,
+   "mass": 2.19,
+   "failed": [
+    "physics:stiffness"
+   ]
+  },
+  {
+   "ref": "prismatic_flexure",
+   "params": {
+    "b": 6.95,
+    "t": 2.05
+   },
+   "pass": true,
+   "mass": 2.195,
+   "failed": []
+  }
+ ]
+}

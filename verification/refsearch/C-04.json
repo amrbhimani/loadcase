@@ -1,0 +1,144 @@
+{
+ "best": [
+  6.304,
+  "dogbone",
+  {
+   "t": 2.0,
+   "R": 16.5,
+   "ws": 9.0
+  }
+ ],
+ "log": [
+  {
+   "ref": "dogbone",
+   "params": {
+    "t": 8.0,
+    "R": 16.5,
+    "ws": 9.0
+   },
+   "pass": true,
+   "mass": 25.216,
+   "failed": []
+  },
+  {
+   "ref": "dogbone",
+   "params": {
+    "t": 1.0,
+    "R": 16.5,
+    "ws": 9.0
+   },
+   "pass": false,
+   "mass": 3.152,
+   "failed": [
+    "physics:net_section",
+    "physics:peak_stress_kt",
+    "physics:bearing:top_pin"
+   ]
+  },
+  {
+   "ref": "dogbone",
+   "params": {
+    "t": 4.5,
+    "R": 16.5,
+    "ws": 9.0
+   },
+   "pass": true,
+   "mass": 14.184,
+   "failed": []
+  },
+  {
+   "ref": "dogbone",
+   "params": {
+    "t": 2.75,
+    "R": 16.5,
+    "ws": 9.0
+   },
+   "pass": true,
+   "mass": 8.668,
+   "failed": []
+  },
+  {
+   "ref": "dogbone",
+   "params": {
+    "t": 1.875,
+    "R": 16.5,
+    "ws": 9.0
+   },
+   "pass": false,
+   "mass": 5.91,
+   "failed": [
+    "physics:net_section",
+    "physics:peak_stress_kt"
+   ]
+  },
+  {
+   "ref": "dogbone",
+   "params": {
+    "t": 2.3125,
+    "R": 16.5,
+    "ws": 9.0
+   },
+   "pass": true,
+   "mass": 7.289,
+   "failed": []
+  },
+  {
+   "ref": "dogbone",
+   "params": {
+    "t": 2.0938,
+    "R": 16.5,
+    "ws": 9.0
+   },
+   "pass": true,
+   "mass": 6.6,
+   "failed": []
+  },
+  {
+   "ref": "dogbone",
+   "params": {
+    "t": 1.9844,
+    "R": 16.5,
+    "ws": 9.0
+   },
+   "pass": false,
+   "mass": 6.255,
+   "failed": [
+    "physics:net_section",
+    "physics:peak_stress_kt"
+   ]
+  },
+  {
+   "ref": "dogbone",
+   "params": {
+    "t": 2.0391,
+    "R": 16.5,
+    "ws": 9.0
+   },
+   "pass": true,
+   "mass": 6.427,
+   "failed": []
+  },
+  {
+   "ref": "dogbone",
+   "params": {
+    "t": 2.0117,
+    "R": 16.5,
+    "ws": 9.0
+   },
+   "pass": true,
+   "mass": 6.341,
+   "failed": []
+  },
+  {
+   "ref": "dogbone",
+   "params": {
+    "t": 2.0,
+    "R": 16.5,
+    "ws": 9.0
+   },
+   "pass": true,
+   "mass": 6.304,
+   "failed": []
+  }
+ ]
+}

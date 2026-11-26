@@ -1,0 +1,116 @@
+{
+ "best": [
+  19.574,
+  "round_rod_square_eyes",
+  {
+   "d": 9.55
+  }
+ ],
+ "log": [
+  {
+   "ref": "round_rod_square_eyes",
+   "params": {
+    "d": 13.0
+   },
+   "pass": true,
+   "mass": 33.364,
+   "failed": []
+  },
+  {
+   "ref": "round_rod_square_eyes",
+   "params": {
+    "d": 6.0
+   },
+   "pass": false,
+   "mass": 9.79,
+   "failed": [
+    "physics:euler_buckling"
+   ]
+  },
+  {
+   "ref": "round_rod_square_eyes",
+   "params": {
+    "d": 9.5
+   },
+   "pass": false,
+   "mass": 19.406,
+   "failed": [
+    "physics:euler_buckling"
+   ]
+  },
+  {
+   "ref": "round_rod_square_eyes",
+   "params": {
+    "d": 11.25
+   },
+   "pass": true,
+   "mass": 25.842,
+   "failed": []
+  },
+  {
+   "ref": "round_rod_square_eyes",
+   "params": {
+    "d": 10.375
+   },
+   "pass": true,
+   "mass": 22.488,
+   "failed": []
+  },
+  {
+   "ref": "round_rod_square_eyes",
+   "params": {
+    "d": 9.9375
+   },
+   "pass": true,
+   "mass": 20.913,
+   "failed": []
+  },
+  {
+   "ref": "round_rod_square_eyes",
+   "params": {
+    "d": 9.7188
+   },
+   "pass": true,
+   "mass": 20.151,
+   "failed": []
+  },
+  {
+   "ref": "round_rod_square_eyes",
+   "params": {
+    "d": 9.6094
+   },
+   "pass": true,
+   "mass": 19.776,
+   "failed": []
+  },
+  {
+   "ref": "round_rod_square_eyes",
+   "params": {
+    "d": 9.5547
+   },
+   "pass": true,
+   "mass": 19.59,
+   "failed": []
+  },
+  {
+   "ref": "round_rod_square_eyes",
+   "params": {
+    "d": 9.5273
+   },
+   "pass": false,
+   "mass": 19.498,
+   "failed": [
+    "physics:euler_buckling"
+   ]
+  },
+  {
+   "ref": "round_rod_square_eyes",
+   "params": {
+    "d": 9.55
+   },
+   "pass": true,
+   "mass": 19.574,
+   "failed": []
+  }
+ ]
+}

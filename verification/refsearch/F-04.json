@@ -1,0 +1,15 @@
+{
+ "best": [
+  6.056,
+  "plate_and_peg",
+  {}
+ ],
+ "log": [
+  {
+   "ref": "plate_and_peg",
+   "params": {},
+   "pass": true,
+   "mass": 6.056
+  }
+ ]
+}

@@ -1,0 +1,147 @@
+{
+ "best": [
+  63.613,
+  "diamond_cavity_box",
+  {
+   "w": 0.8
+  }
+ ],
+ "log": [
+  {
+   "ref": "diamond_cavity_box",
+   "params": {
+    "w": 9.5
+   },
+   "pass": true,
+   "mass": 92.913,
+   "failed": []
+  },
+  {
+   "ref": "diamond_cavity_box",
+   "params": {
+    "w": 0.8
+   },
+   "pass": true,
+   "mass": 63.613,
+   "failed": []
+  },
+  {
+   "ref": "diamond_cavity_box",
+   "params": {
+    "w": 0.8
+   },
+   "pass": true,
+   "mass": 63.613,
+   "failed": []
+  },
+  {
+   "ref": "solid_rectangle",
+   "params": {
+    "h": 25.0
+   },
+   "pass": true,
+   "mass": 93.0,
+   "failed": []
+  },
+  {
+   "ref": "solid_rectangle",
+   "params": {
+    "h": 18.0
+   },
+   "pass": false,
+   "mass": 66.96,
+   "failed": [
+    "physics:deflection:tip"
+   ]
+  },
+  {
+   "ref": "solid_rectangle",
+   "params": {
+    "h": 21.5
+   },
+   "pass": false,
+   "mass": 79.98,
+   "failed": [
+    "physics:deflection:tip"
+   ]
+  },
+  {
+   "ref": "solid_rectangle",
+   "params": {
+    "h": 23.25
+   },
+   "pass": true,
+   "mass": 86.49,
+   "failed": []
+  },
+  {
+   "ref": "solid_rectangle",
+   "params": {
+    "h": 22.375
+   },
+   "pass": false,
+   "mass": 83.235,
+   "failed": [
+    "physics:deflection:tip"
+   ]
+  },
+  {
+   "ref": "solid_rectangle",
+   "params": {
+    "h": 22.8125
+   },
+   "pass": true,
+   "mass": 84.862,
+   "failed": []
+  },
+  {
+   "ref": "solid_rectangle",
+   "params": {
+    "h": 22.5938
+   },
+   "pass": true,
+   "mass": 84.049,
+   "failed": []
+  },
+  {
+   "ref": "solid_rectangle",
+   "params": {
+    "h": 22.4844
+   },
+   "pass": false,
+   "mass": 83.642,
+   "failed": [
+    "physics:deflection:tip"
+   ]
+  },
+  {
+   "ref": "solid_rectangle",
+   "params": {
+    "h": 22.5391
+   },
+   "pass": true,
+   "mass": 83.845,
+   "failed": []
+  },
+  {
+   "ref": "solid_rectangle",
+   "params": {
+    "h": 22.5
+   },
+   "pass": false,
+   "mass": 83.7,
+   "failed": [
+    "physics:deflection:tip"
+   ]
+  },
+  {
+   "ref": "solid_rectangle",
+   "params": {
+    "h": 22.55
+   },
+   "pass": true,
+   "mass": 83.886,
+   "failed": []
+  }
+ ]
+}

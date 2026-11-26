@@ -1,0 +1,9 @@
+# private split: never committed, never pushed
+private/
+
+# runs and caches
+runs/
+__pycache__/
+*.py[oc]
+.venv
+.DS_Store

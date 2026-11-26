@@ -1,0 +1,293 @@
+{
+ "best": [
+  41.704,
+  "u_channel",
+  {
+   "H": 10.55,
+   "tw": 1.0
+  }
+ ],
+ "log": [
+  {
+   "ref": "u_channel",
+   "params": {
+    "H": 28.0,
+    "tw": 1.0
+   },
+   "pass": true,
+   "mass": 55.552,
+   "failed": []
+  },
+  {
+   "ref": "u_channel",
+   "params": {
+    "H": 3.0,
+    "tw": 1.0
+   },
+   "pass": false,
+   "mass": 35.712,
+   "failed": [
+    "physics:deflection:midspan",
+    "physics:bending_tension",
+    "physics:bending_compression"
+   ]
+  },
+  {
+   "ref": "u_channel",
+   "params": {
+    "H": 15.5,
+    "tw": 1.0
+   },
+   "pass": true,
+   "mass": 45.632,
+   "failed": []
+  },
+  {
+   "ref": "u_channel",
+   "params": {
+    "H": 9.25,
+    "tw": 1.0
+   },
+   "pass": false,
+   "mass": 40.672,
+   "failed": [
+    "physics:deflection:midspan"
+   ]
+  },
+  {
+   "ref": "u_channel",
+   "params": {
+    "H": 12.375,
+    "tw": 1.0
+   },
+   "pass": true,
+   "mass": 43.152,
+   "failed": []
+  },
+  {
+   "ref": "u_channel",
+   "params": {
+    "H": 10.8125,
+    "tw": 1.0
+   },
+   "pass": true,
+   "mass": 41.912,
+   "failed": []
+  },
+  {
+   "ref": "u_channel",
+   "params": {
+    "H": 10.0312,
+    "tw": 1.0
+   },
+   "pass": false,
+   "mass": 41.292,
+   "failed": [
+    "physics:deflection:midspan"
+   ]
+  },
+  {
+   "ref": "u_channel",
+   "params": {
+    "H": 10.4219,
+    "tw": 1.0
+   },
+   "pass": false,
+   "mass": 41.602,
+   "failed": [
+    "physics:deflection:midspan"
+   ]
+  },
+  {
+   "ref": "u_channel",
+   "params": {
+    "H": 10.6172,
+    "tw": 1.0
+   },
+   "pass": true,
+   "mass": 41.757,
+   "failed": []
+  },
+  {
+   "ref": "u_channel",
+   "params": {
+    "H": 10.45,
+    "tw": 1.0
+   },
+   "pass": false,
+   "mass": 41.624,
+   "failed": [
+    "physics:deflection:midspan"
+   ]
+  },
+  {
+   "ref": "u_channel",
+   "params": {
+    "H": 10.5,
+    "tw": 1.0
+   },
+   "pass": false,
+   "mass": 41.664,
+   "failed": [
+    "physics:deflection:midspan"
+   ]
+  },
+  {
+   "ref": "u_channel",
+   "params": {
+    "H": 10.55,
+    "tw": 1.0
+   },
+   "pass": true,
+   "mass": 41.704,
+   "failed": []
+  },
+  {
+   "ref": "u_channel",
+   "params": {
+    "H": 28.0,
+    "tw": 1.6
+   },
+   "pass": true,
+   "mass": 69.837,
+   "failed": []
+  },
+  {
+   "ref": "u_channel",
+   "params": {
+    "H": 3.0,
+    "tw": 1.6
+   },
+   "pass": false,
+   "mass": 38.093,
+   "failed": [
+    "physics:deflection:midspan",
+    "physics:bending_compression"
+   ]
+  },
+  {
+   "ref": "u_channel",
+   "params": {
+    "H": 15.5,
+    "tw": 1.6
+   },
+   "pass": true,
+   "mass": 53.965,
+   "failed": []
+  },
+  {
+   "ref": "u_channel",
+   "params": {
+    "H": 9.25,
+    "tw": 1.6
+   },
+   "pass": true,
+   "mass": 46.029,
+   "failed": []
+  },
+  {
+   "ref": "u_channel",
+   "params": {
+    "H": 6.125,
+    "tw": 1.6
+   },
+   "pass": false,
+   "mass": 42.061,
+   "failed": [
+    "physics:deflection:midspan"
+   ]
+  },
+  {
+   "ref": "u_channel",
+   "params": {
+    "H": 7.6875,
+    "tw": 1.6
+   },
+   "pass": false,
+   "mass": 44.045,
+   "failed": [
+    "physics:deflection:midspan"
+   ]
+  },
+  {
+   "ref": "u_channel",
+   "params": {
+    "H": 8.4688,
+    "tw": 1.6
+   },
+   "pass": false,
+   "mass": 45.037,
+   "failed": [
+    "physics:deflection:midspan"
+   ]
+  },
+  {
+   "ref": "u_channel",
+   "params": {
+    "H": 8.8594,
+    "tw": 1.6
+   },
+   "pass": false,
+   "mass": 45.533,
+   "failed": [
+    "physics:deflection:midspan"
+   ]
+  },
+  {
+   "ref": "u_channel",
+   "params": {
+    "H": 9.0547,
+    "tw": 1.6
+   },
+   "pass": true,
+   "mass": 45.781,
+   "failed": []
+  },
+  {
+   "ref": "u_channel",
+   "params": {
+    "H": 8.9,
+    "tw": 1.6
+   },
+   "pass": false,
+   "mass": 45.584,
+   "failed": [
+    "physics:deflection:midspan"
+   ]
+  },
+  {
+   "ref": "u_channel",
+   "params": {
+    "H": 8.95,
+    "tw": 1.6
+   },
+   "pass": false,
+   "mass": 45.648,
+   "failed": [
+    "physics:deflection:midspan"
+   ]
+  },
+  {
+   "ref": "u_channel",
+   "params": {
+    "H": 9.0,
+    "tw": 1.6
+   },
+   "pass": false,
+   "mass": 45.711,
+   "failed": [
+    "physics:deflection:midspan"
+   ]
+  },
+  {
+   "ref": "u_channel",
+   "params": {
+    "H": 9.05,
+    "tw": 1.6
+   },
+   "pass": true,
+   "mass": 45.775,
+   "failed": []
+  }
+ ]
+}

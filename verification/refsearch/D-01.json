@@ -1,0 +1,326 @@
+{
+ "best": [
+  17.757,
+  "thin_tube",
+  {
+   "D": 15.95,
+   "t": 0.8
+  }
+ ],
+ "log": [
+  {
+   "ref": "thin_tube",
+   "params": {
+    "D": 18.5,
+    "t": 0.8
+   },
+   "pass": true,
+   "mass": 19.297,
+   "failed": []
+  },
+  {
+   "ref": "thin_tube",
+   "params": {
+    "D": 10.0,
+    "t": 0.8
+   },
+   "pass": false,
+   "mass": 15.124,
+   "failed": [
+    "physics:euler_buckling"
+   ]
+  },
+  {
+   "ref": "thin_tube",
+   "params": {
+    "D": 14.25,
+    "t": 0.8
+   },
+   "pass": false,
+   "mass": 16.887,
+   "failed": [
+    "physics:euler_buckling"
+   ]
+  },
+  {
+   "ref": "thin_tube",
+   "params": {
+    "D": 16.375,
+    "t": 0.8
+   },
+   "pass": true,
+   "mass": 17.992,
+   "failed": []
+  },
+  {
+   "ref": "thin_tube",
+   "params": {
+    "D": 15.3125,
+    "t": 0.8
+   },
+   "pass": false,
+   "mass": 17.417,
+   "failed": [
+    "physics:euler_buckling"
+   ]
+  },
+  {
+   "ref": "thin_tube",
+   "params": {
+    "D": 15.8438,
+    "t": 0.8
+   },
+   "pass": false,
+   "mass": 17.699,
+   "failed": [
+    "physics:euler_buckling"
+   ]
+  },
+  {
+   "ref": "thin_tube",
+   "params": {
+    "D": 16.1094,
+    "t": 0.8
+   },
+   "pass": true,
+   "mass": 17.844,
+   "failed": []
+  },
+  {
+   "ref": "thin_tube",
+   "params": {
+    "D": 15.9766,
+    "t": 0.8
+   },
+   "pass": true,
+   "mass": 17.771,
+   "failed": []
+  },
+  {
+   "ref": "thin_tube",
+   "params": {
+    "D": 15.9102,
+    "t": 0.8
+   },
+   "pass": true,
+   "mass": 17.735,
+   "failed": []
+  },
+  {
+   "ref": "thin_tube",
+   "params": {
+    "D": 15.95,
+    "t": 0.8
+   },
+   "pass": true,
+   "mass": 17.757,
+   "failed": []
+  },
+  {
+   "ref": "thin_tube",
+   "params": {
+    "D": 18.5,
+    "t": 1.2
+   },
+   "pass": true,
+   "mass": 22.067,
+   "failed": []
+  },
+  {
+   "ref": "thin_tube",
+   "params": {
+    "D": 10.0,
+    "t": 1.2
+   },
+   "pass": false,
+   "mass": 16.52,
+   "failed": [
+    "physics:euler_buckling"
+   ]
+  },
+  {
+   "ref": "thin_tube",
+   "params": {
+    "D": 14.25,
+    "t": 1.2
+   },
+   "pass": false,
+   "mass": 18.984,
+   "failed": [
+    "physics:euler_buckling"
+   ]
+  },
+  {
+   "ref": "thin_tube",
+   "params": {
+    "D": 16.375,
+    "t": 1.2
+   },
+   "pass": true,
+   "mass": 20.43,
+   "failed": []
+  },
+  {
+   "ref": "thin_tube",
+   "params": {
+    "D": 15.3125,
+    "t": 1.2
+   },
+   "pass": true,
+   "mass": 19.685,
+   "failed": []
+  },
+  {
+   "ref": "thin_tube",
+   "params": {
+    "D": 14.7812,
+    "t": 1.2
+   },
+   "pass": true,
+   "mass": 19.33,
+   "failed": []
+  },
+  {
+   "ref": "thin_tube",
+   "params": {
+    "D": 14.5156,
+    "t": 1.2
+   },
+   "pass": true,
+   "mass": 19.156,
+   "failed": []
+  },
+  {
+   "ref": "thin_tube",
+   "params": {
+    "D": 14.3828,
+    "t": 1.2
+   },
+   "pass": true,
+   "mass": 19.07,
+   "failed": []
+  },
+  {
+   "ref": "thin_tube",
+   "params": {
+    "D": 14.3164,
+    "t": 1.2
+   },
+   "pass": false,
+   "mass": 19.027,
+   "failed": [
+    "physics:euler_buckling"
+   ]
+  },
+  {
+   "ref": "thin_tube",
+   "params": {
+    "D": 14.4,
+    "t": 1.2
+   },
+   "pass": true,
+   "mass": 19.081,
+   "failed": []
+  },
+  {
+   "ref": "solid_rod",
+   "params": {
+    "d": 18.0
+   },
+   "pass": true,
+   "mass": 47.923,
+   "failed": []
+  },
+  {
+   "ref": "solid_rod",
+   "params": {
+    "d": 8.0
+   },
+   "pass": false,
+   "mass": 18.976,
+   "failed": [
+    "physics:euler_buckling"
+   ]
+  },
+  {
+   "ref": "solid_rod",
+   "params": {
+    "d": 13.0
+   },
+   "pass": true,
+   "mass": 30.516,
+   "failed": []
+  },
+  {
+   "ref": "solid_rod",
+   "params": {
+    "d": 10.5
+   },
+   "pass": false,
+   "mass": 24.027,
+   "failed": [
+    "physics:euler_buckling"
+   ]
+  },
+  {
+   "ref": "solid_rod",
+   "params": {
+    "d": 11.75
+   },
+   "pass": false,
+   "mass": 27.09,
+   "failed": [
+    "physics:euler_buckling"
+   ]
+  },
+  {
+   "ref": "solid_rod",
+   "params": {
+    "d": 12.375
+   },
+   "pass": true,
+   "mass": 28.757,
+   "failed": []
+  },
+  {
+   "ref": "solid_rod",
+   "params": {
+    "d": 12.0625
+   },
+   "pass": false,
+   "mass": 27.912,
+   "failed": [
+    "physics:euler_buckling"
+   ]
+  },
+  {
+   "ref": "solid_rod",
+   "params": {
+    "d": 12.2188
+   },
+   "pass": true,
+   "mass": 28.332,
+   "failed": []
+  },
+  {
+   "ref": "solid_rod",
+   "params": {
+    "d": 12.1406
+   },
+   "pass": false,
+   "mass": 28.121,
+   "failed": [
+    "physics:euler_buckling"
+   ]
+  },
+  {
+   "ref": "solid_rod",
+   "params": {
+    "d": 12.25
+   },
+   "pass": true,
+   "mass": 28.417,
+   "failed": []
+  }
+ ]
+}

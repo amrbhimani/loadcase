@@ -1,0 +1,127 @@
+{
+ "best": [
+  14.408,
+  "filleted_waist",
+  {
+   "r": 2.35
+  }
+ ],
+ "log": [
+  {
+   "ref": "filleted_waist",
+   "params": {
+    "r": 14.0
+   },
+   "pass": true,
+   "mass": 15.166,
+   "failed": []
+  },
+  {
+   "ref": "filleted_waist",
+   "params": {
+    "r": 0.3
+   },
+   "pass": false,
+   "mass": 14.384,
+   "failed": [
+    "physics:peak_stress_kt"
+   ]
+  },
+  {
+   "ref": "filleted_waist",
+   "params": {
+    "r": 7.15
+   },
+   "pass": true,
+   "mass": 14.602,
+   "failed": []
+  },
+  {
+   "ref": "filleted_waist",
+   "params": {
+    "r": 3.725
+   },
+   "pass": true,
+   "mass": 14.443,
+   "failed": []
+  },
+  {
+   "ref": "filleted_waist",
+   "params": {
+    "r": 2.0125
+   },
+   "pass": false,
+   "mass": 14.401,
+   "failed": [
+    "physics:peak_stress_kt"
+   ]
+  },
+  {
+   "ref": "filleted_waist",
+   "params": {
+    "r": 2.8688
+   },
+   "pass": true,
+   "mass": 14.419,
+   "failed": []
+  },
+  {
+   "ref": "filleted_waist",
+   "params": {
+    "r": 2.4406
+   },
+   "pass": true,
+   "mass": 14.409,
+   "failed": []
+  },
+  {
+   "ref": "filleted_waist",
+   "params": {
+    "r": 2.2266
+   },
+   "pass": false,
+   "mass": 14.405,
+   "failed": [
+    "physics:peak_stress_kt"
+   ]
+  },
+  {
+   "ref": "filleted_waist",
+   "params": {
+    "r": 2.3336
+   },
+   "pass": false,
+   "mass": 14.407,
+   "failed": [
+    "physics:peak_stress_kt"
+   ]
+  },
+  {
+   "ref": "filleted_waist",
+   "params": {
+    "r": 2.3871
+   },
+   "pass": true,
+   "mass": 14.408,
+   "failed": []
+  },
+  {
+   "ref": "filleted_waist",
+   "params": {
+    "r": 2.3604
+   },
+   "pass": true,
+   "mass": 14.408,
+   "failed": []
+  },
+  {
+   "ref": "filleted_waist",
+   "params": {
+    "r": 2.35
+   },
+   "pass": true,
+   "mass": 14.408,
+   "failed": []
+  }
+ ]
+}

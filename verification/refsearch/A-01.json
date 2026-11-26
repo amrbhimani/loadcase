@@ -1,0 +1,15 @@
+{
+ "best": [
+  14.619,
+  "padded_plate",
+  {}
+ ],
+ "log": [
+  {
+   "ref": "padded_plate",
+   "params": {},
+   "pass": true,
+   "mass": 14.619
+  }
+ ]
+}

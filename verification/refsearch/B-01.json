@@ -1,0 +1,569 @@
+{
+ "best": [
+  42.571,
+  "twin_web_channel",
+  {
+   "tf": 5.0,
+   "tp": 3.0,
+   "tw": 1.6,
+   "h0": 32.3,
+   "h1": 6.0
+  }
+ ],
+ "log": [
+  {
+   "ref": "twin_web_channel",
+   "params": {
+    "tf": 5.0,
+    "tp": 3.0,
+    "tw": 1.6,
+    "h0": 80.0,
+    "h1": 6.0
+   },
+   "pass": true,
+   "mass": 60.564,
+   "failed": []
+  },
+  {
+   "ref": "twin_web_channel",
+   "params": {
+    "tf": 5.0,
+    "tp": 3.0,
+    "tw": 1.6,
+    "h0": 15.0,
+    "h1": 6.0
+   },
+   "pass": false,
+   "mass": 36.045,
+   "failed": [
+    "physics:deflection:shelf front",
+    "physics:bending_compression"
+   ]
+  },
+  {
+   "ref": "twin_web_channel",
+   "params": {
+    "tf": 5.0,
+    "tp": 3.0,
+    "tw": 1.6,
+    "h0": 47.5,
+    "h1": 6.0
+   },
+   "pass": true,
+   "mass": 48.304,
+   "failed": []
+  },
+  {
+   "ref": "twin_web_channel",
+   "params": {
+    "tf": 5.0,
+    "tp": 3.0,
+    "tw": 1.6,
+    "h0": 31.25,
+    "h1": 6.0
+   },
+   "pass": false,
+   "mass": 42.175,
+   "failed": [
+    "physics:deflection:shelf front"
+   ]
+  },
+  {
+   "ref": "twin_web_channel",
+   "params": {
+    "tf": 5.0,
+    "tp": 3.0,
+    "tw": 1.6,
+    "h0": 39.375,
+    "h1": 6.0
+   },
+   "pass": true,
+   "mass": 45.24,
+   "failed": []
+  },
+  {
+   "ref": "twin_web_channel",
+   "params": {
+    "tf": 5.0,
+    "tp": 3.0,
+    "tw": 1.6,
+    "h0": 35.3125,
+    "h1": 6.0
+   },
+   "pass": true,
+   "mass": 43.707,
+   "failed": []
+  },
+  {
+   "ref": "twin_web_channel",
+   "params": {
+    "tf": 5.0,
+    "tp": 3.0,
+    "tw": 1.6,
+    "h0": 33.2812,
+    "h1": 6.0
+   },
+   "pass": true,
+   "mass": 42.941,
+   "failed": []
+  },
+  {
+   "ref": "twin_web_channel",
+   "params": {
+    "tf": 5.0,
+    "tp": 3.0,
+    "tw": 1.6,
+    "h0": 32.2656,
+    "h1": 6.0
+   },
+   "pass": true,
+   "mass": 42.558,
+   "failed": []
+  },
+  {
+   "ref": "twin_web_channel",
+   "params": {
+    "tf": 5.0,
+    "tp": 3.0,
+    "tw": 1.6,
+    "h0": 31.7578,
+    "h1": 6.0
+   },
+   "pass": false,
+   "mass": 42.366,
+   "failed": [
+    "physics:deflection:shelf front"
+   ]
+  },
+  {
+   "ref": "twin_web_channel",
+   "params": {
+    "tf": 5.0,
+    "tp": 3.0,
+    "tw": 1.6,
+    "h0": 32.3,
+    "h1": 6.0
+   },
+   "pass": true,
+   "mass": 42.571,
+   "failed": []
+  },
+  {
+   "ref": "twin_web_channel",
+   "params": {
+    "tf": 5.0,
+    "tp": 3.0,
+    "tw": 1.6,
+    "h0": 80.0,
+    "h1": 10.0
+   },
+   "pass": true,
+   "mass": 62.15,
+   "failed": []
+  },
+  {
+   "ref": "twin_web_channel",
+   "params": {
+    "tf": 5.0,
+    "tp": 3.0,
+    "tw": 1.6,
+    "h0": 15.0,
+    "h1": 10.0
+   },
+   "pass": false,
+   "mass": 37.631,
+   "failed": [
+    "physics:deflection:shelf front",
+    "physics:bending_compression"
+   ]
+  },
+  {
+   "ref": "twin_web_channel",
+   "params": {
+    "tf": 5.0,
+    "tp": 3.0,
+    "tw": 1.6,
+    "h0": 47.5,
+    "h1": 10.0
+   },
+   "pass": true,
+   "mass": 49.891,
+   "failed": []
+  },
+  {
+   "ref": "twin_web_channel",
+   "params": {
+    "tf": 5.0,
+    "tp": 3.0,
+    "tw": 1.6,
+    "h0": 31.25,
+    "h1": 10.0
+   },
+   "pass": true,
+   "mass": 43.761,
+   "failed": []
+  },
+  {
+   "ref": "twin_web_channel",
+   "params": {
+    "tf": 5.0,
+    "tp": 3.0,
+    "tw": 1.6,
+    "h0": 23.125,
+    "h1": 10.0
+   },
+   "pass": false,
+   "mass": 40.696,
+   "failed": [
+    "physics:deflection:shelf front"
+   ]
+  },
+  {
+   "ref": "twin_web_channel",
+   "params": {
+    "tf": 5.0,
+    "tp": 3.0,
+    "tw": 1.6,
+    "h0": 27.1875,
+    "h1": 10.0
+   },
+   "pass": false,
+   "mass": 42.229,
+   "failed": [
+    "physics:deflection:shelf front"
+   ]
+  },
+  {
+   "ref": "twin_web_channel",
+   "params": {
+    "tf": 5.0,
+    "tp": 3.0,
+    "tw": 1.6,
+    "h0": 29.2188,
+    "h1": 10.0
+   },
+   "pass": false,
+   "mass": 42.995,
+   "failed": [
+    "physics:deflection:shelf front"
+   ]
+  },
+  {
+   "ref": "twin_web_channel",
+   "params": {
+    "tf": 5.0,
+    "tp": 3.0,
+    "tw": 1.6,
+    "h0": 30.2344,
+    "h1": 10.0
+   },
+   "pass": true,
+   "mass": 43.378,
+   "failed": []
+  },
+  {
+   "ref": "twin_web_channel",
+   "params": {
+    "tf": 5.0,
+    "tp": 3.0,
+    "tw": 1.6,
+    "h0": 29.7266,
+    "h1": 10.0
+   },
+   "pass": true,
+   "mass": 43.186,
+   "failed": []
+  },
+  {
+   "ref": "twin_web_channel",
+   "params": {
+    "tf": 5.0,
+    "tp": 3.0,
+    "tw": 1.6,
+    "h0": 29.75,
+    "h1": 10.0
+   },
+   "pass": true,
+   "mass": 43.195,
+   "failed": []
+  },
+  {
+   "ref": "twin_web_channel",
+   "params": {
+    "tf": 5.0,
+    "tp": 3.0,
+    "tw": 2.4,
+    "h0": 80.0,
+    "h1": 6.0
+   },
+   "pass": true,
+   "mass": 75.681,
+   "failed": []
+  },
+  {
+   "ref": "twin_web_channel",
+   "params": {
+    "tf": 5.0,
+    "tp": 3.0,
+    "tw": 2.4,
+    "h0": 15.0,
+    "h1": 6.0
+   },
+   "pass": false,
+   "mass": 38.903,
+   "failed": [
+    "physics:deflection:shelf front",
+    "physics:bending_compression"
+   ]
+  },
+  {
+   "ref": "twin_web_channel",
+   "params": {
+    "tf": 5.0,
+    "tp": 3.0,
+    "tw": 2.4,
+    "h0": 47.5,
+    "h1": 6.0
+   },
+   "pass": true,
+   "mass": 57.292,
+   "failed": []
+  },
+  {
+   "ref": "twin_web_channel",
+   "params": {
+    "tf": 5.0,
+    "tp": 3.0,
+    "tw": 2.4,
+    "h0": 31.25,
+    "h1": 6.0
+   },
+   "pass": true,
+   "mass": 48.098,
+   "failed": []
+  },
+  {
+   "ref": "twin_web_channel",
+   "params": {
+    "tf": 5.0,
+    "tp": 3.0,
+    "tw": 2.4,
+    "h0": 23.125,
+    "h1": 6.0
+   },
+   "pass": false,
+   "mass": 43.5,
+   "failed": [
+    "physics:deflection:shelf front"
+   ]
+  },
+  {
+   "ref": "twin_web_channel",
+   "params": {
+    "tf": 5.0,
+    "tp": 3.0,
+    "tw": 2.4,
+    "h0": 27.1875,
+    "h1": 6.0
+   },
+   "pass": false,
+   "mass": 45.799,
+   "failed": [
+    "physics:deflection:shelf front"
+   ]
+  },
+  {
+   "ref": "twin_web_channel",
+   "params": {
+    "tf": 5.0,
+    "tp": 3.0,
+    "tw": 2.4,
+    "h0": 29.2188,
+    "h1": 6.0
+   },
+   "pass": true,
+   "mass": 46.948,
+   "failed": []
+  },
+  {
+   "ref": "twin_web_channel",
+   "params": {
+    "tf": 5.0,
+    "tp": 3.0,
+    "tw": 2.4,
+    "h0": 28.2031,
+    "h1": 6.0
+   },
+   "pass": false,
+   "mass": 46.374,
+   "failed": [
+    "physics:deflection:shelf front"
+   ]
+  },
+  {
+   "ref": "twin_web_channel",
+   "params": {
+    "tf": 5.0,
+    "tp": 3.0,
+    "tw": 2.4,
+    "h0": 28.7109,
+    "h1": 6.0
+   },
+   "pass": true,
+   "mass": 46.661,
+   "failed": []
+  },
+  {
+   "ref": "twin_web_channel",
+   "params": {
+    "tf": 5.0,
+    "tp": 3.0,
+    "tw": 2.4,
+    "h0": 28.75,
+    "h1": 6.0
+   },
+   "pass": true,
+   "mass": 46.683,
+   "failed": []
+  },
+  {
+   "ref": "twin_web_channel",
+   "params": {
+    "tf": 5.0,
+    "tp": 3.0,
+    "tw": 2.4,
+    "h0": 80.0,
+    "h1": 10.0
+   },
+   "pass": true,
+   "mass": 78.06,
+   "failed": []
+  },
+  {
+   "ref": "twin_web_channel",
+   "params": {
+    "tf": 5.0,
+    "tp": 3.0,
+    "tw": 2.4,
+    "h0": 15.0,
+    "h1": 10.0
+   },
+   "pass": false,
+   "mass": 41.282,
+   "failed": [
+    "physics:deflection:shelf front",
+    "physics:bending_compression"
+   ]
+  },
+  {
+   "ref": "twin_web_channel",
+   "params": {
+    "tf": 5.0,
+    "tp": 3.0,
+    "tw": 2.4,
+    "h0": 47.5,
+    "h1": 10.0
+   },
+   "pass": true,
+   "mass": 59.671,
+   "failed": []
+  },
+  {
+   "ref": "twin_web_channel",
+   "params": {
+    "tf": 5.0,
+    "tp": 3.0,
+    "tw": 2.4,
+    "h0": 31.25,
+    "h1": 10.0
+   },
+   "pass": true,
+   "mass": 50.477,
+   "failed": []
+  },
+  {
+   "ref": "twin_web_channel",
+   "params": {
+    "tf": 5.0,
+    "tp": 3.0,
+    "tw": 2.4,
+    "h0": 23.125,
+    "h1": 10.0
+   },
+   "pass": false,
+   "mass": 45.88,
+   "failed": [
+    "physics:deflection:shelf front"
+   ]
+  },
+  {
+   "ref": "twin_web_channel",
+   "params": {
+    "tf": 5.0,
+    "tp": 3.0,
+    "tw": 2.4,
+    "h0": 27.1875,
+    "h1": 10.0
+   },
+   "pass": true,
+   "mass": 48.178,
+   "failed": []
+  },
+  {
+   "ref": "twin_web_channel",
+   "params": {
+    "tf": 5.0,
+    "tp": 3.0,
+    "tw": 2.4,
+    "h0": 25.1562,
+    "h1": 10.0
+   },
+   "pass": false,
+   "mass": 47.029,
+   "failed": [
+    "physics:deflection:shelf front"
+   ]
+  },
+  {
+   "ref": "twin_web_channel",
+   "params": {
+    "tf": 5.0,
+    "tp": 3.0,
+    "tw": 2.4,
+    "h0": 26.1719,
+    "h1": 10.0
+   },
+   "pass": false,
+   "mass": 47.604,
+   "failed": [
+    "physics:deflection:shelf front"
+   ]
+  },
+  {
+   "ref": "twin_web_channel",
+   "params": {
+    "tf": 5.0,
+    "tp": 3.0,
+    "tw": 2.4,
+    "h0": 26.6797,
+    "h1": 10.0
+   },
+   "pass": true,
+   "mass": 47.891,
+   "failed": []
+  },
+  {
+   "ref": "twin_web_channel",
+   "params": {
+    "tf": 5.0,
+    "tp": 3.0,
+    "tw": 2.4,
+    "h0": 26.7,
+    "h1": 10.0
+   },
+   "pass": true,
+   "mass": 47.902,
+   "failed": []
+  }
+ ]
+}

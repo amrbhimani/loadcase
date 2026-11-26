@@ -1,0 +1,353 @@
+{
+ "best": [
+  29.396,
+  "diamond_cavity_square",
+  {
+   "b": 15.2,
+   "tw": 1.2
+  }
+ ],
+ "log": [
+  {
+   "ref": "diamond_cavity_square",
+   "params": {
+    "b": 26.0,
+    "tw": 1.2
+   },
+   "pass": true,
+   "mass": 71.588,
+   "failed": []
+  },
+  {
+   "ref": "diamond_cavity_square",
+   "params": {
+    "b": 9.0,
+    "tw": 1.2
+   },
+   "pass": false,
+   "mass": 13.616,
+   "failed": [
+    "interface:probe:flange bears on the wall around the screws",
+    "physics:deflection:strap point",
+    "physics:twist:pin"
+   ]
+  },
+  {
+   "ref": "diamond_cavity_square",
+   "params": {
+    "b": 17.5,
+    "tw": 1.2
+   },
+   "pass": true,
+   "mass": 36.485,
+   "failed": []
+  },
+  {
+   "ref": "diamond_cavity_square",
+   "params": {
+    "b": 13.25,
+    "tw": 1.2
+   },
+   "pass": false,
+   "mass": 23.909,
+   "failed": [
+    "physics:deflection:strap point",
+    "physics:twist:pin",
+    "physics:bending_tension"
+   ]
+  },
+  {
+   "ref": "diamond_cavity_square",
+   "params": {
+    "b": 15.375,
+    "tw": 1.2
+   },
+   "pass": true,
+   "mass": 29.911,
+   "failed": []
+  },
+  {
+   "ref": "diamond_cavity_square",
+   "params": {
+    "b": 14.3125,
+    "tw": 1.2
+   },
+   "pass": false,
+   "mass": 26.839,
+   "failed": [
+    "physics:twist:pin"
+   ]
+  },
+  {
+   "ref": "diamond_cavity_square",
+   "params": {
+    "b": 14.8438,
+    "tw": 1.2
+   },
+   "pass": false,
+   "mass": 28.357,
+   "failed": [
+    "physics:twist:pin"
+   ]
+  },
+  {
+   "ref": "diamond_cavity_square",
+   "params": {
+    "b": 15.1094,
+    "tw": 1.2
+   },
+   "pass": true,
+   "mass": 29.13,
+   "failed": []
+  },
+  {
+   "ref": "diamond_cavity_square",
+   "params": {
+    "b": 14.9766,
+    "tw": 1.2
+   },
+   "pass": false,
+   "mass": 28.743,
+   "failed": [
+    "physics:twist:pin"
+   ]
+  },
+  {
+   "ref": "diamond_cavity_square",
+   "params": {
+    "b": 15.15,
+    "tw": 1.2
+   },
+   "pass": false,
+   "mass": 29.249,
+   "failed": [
+    "physics:twist:pin"
+   ]
+  },
+  {
+   "ref": "diamond_cavity_square",
+   "params": {
+    "b": 15.2,
+    "tw": 1.2
+   },
+   "pass": true,
+   "mass": 29.396,
+   "failed": []
+  },
+  {
+   "ref": "diamond_cavity_square",
+   "params": {
+    "b": 26.0,
+    "tw": 1.6
+   },
+   "pass": true,
+   "mass": 73.797,
+   "failed": []
+  },
+  {
+   "ref": "diamond_cavity_square",
+   "params": {
+    "b": 9.0,
+    "tw": 1.6
+   },
+   "pass": false,
+   "mass": 14.207,
+   "failed": [
+    "interface:probe:flange bears on the wall around the screws",
+    "physics:deflection:strap point",
+    "physics:twist:pin"
+   ]
+  },
+  {
+   "ref": "diamond_cavity_square",
+   "params": {
+    "b": 17.5,
+    "tw": 1.6
+   },
+   "pass": true,
+   "mass": 37.885,
+   "failed": []
+  },
+  {
+   "ref": "diamond_cavity_square",
+   "params": {
+    "b": 13.25,
+    "tw": 1.6
+   },
+   "pass": false,
+   "mass": 24.904,
+   "failed": [
+    "physics:deflection:strap point",
+    "physics:twist:pin",
+    "physics:bending_tension"
+   ]
+  },
+  {
+   "ref": "diamond_cavity_square",
+   "params": {
+    "b": 15.375,
+    "tw": 1.6
+   },
+   "pass": true,
+   "mass": 31.109,
+   "failed": []
+  },
+  {
+   "ref": "diamond_cavity_square",
+   "params": {
+    "b": 14.3125,
+    "tw": 1.6
+   },
+   "pass": false,
+   "mass": 27.935,
+   "failed": [
+    "physics:twist:pin"
+   ]
+  },
+  {
+   "ref": "diamond_cavity_square",
+   "params": {
+    "b": 14.8438,
+    "tw": 1.6
+   },
+   "pass": true,
+   "mass": 29.504,
+   "failed": []
+  },
+  {
+   "ref": "diamond_cavity_square",
+   "params": {
+    "b": 14.5781,
+    "tw": 1.6
+   },
+   "pass": false,
+   "mass": 28.715,
+   "failed": [
+    "physics:twist:pin"
+   ]
+  },
+  {
+   "ref": "diamond_cavity_square",
+   "params": {
+    "b": 14.7109,
+    "tw": 1.6
+   },
+   "pass": false,
+   "mass": 29.108,
+   "failed": [
+    "physics:twist:pin"
+   ]
+  },
+  {
+   "ref": "diamond_cavity_square",
+   "params": {
+    "b": 14.85,
+    "tw": 1.6
+   },
+   "pass": true,
+   "mass": 29.523,
+   "failed": []
+  },
+  {
+   "ref": "solid_square",
+   "params": {
+    "b": 26.0
+   },
+   "pass": true,
+   "mass": 104.738,
+   "failed": []
+  },
+  {
+   "ref": "solid_square",
+   "params": {
+    "b": 9.0
+   },
+   "pass": false,
+   "mass": 16.209,
+   "failed": [
+    "interface:probe:flange bears on the wall around the screws",
+    "physics:deflection:strap point",
+    "physics:twist:pin"
+   ]
+  },
+  {
+   "ref": "solid_square",
+   "params": {
+    "b": 17.5
+   },
+   "pass": true,
+   "mass": 50.057,
+   "failed": []
+  },
+  {
+   "ref": "solid_square",
+   "params": {
+    "b": 13.25
+   },
+   "pass": false,
+   "mass": 30.915,
+   "failed": [
+    "physics:twist:pin",
+    "physics:bending_tension"
+   ]
+  },
+  {
+   "ref": "solid_square",
+   "params": {
+    "b": 15.375
+   },
+   "pass": true,
+   "mass": 39.932,
+   "failed": []
+  },
+  {
+   "ref": "solid_square",
+   "params": {
+    "b": 14.3125
+   },
+   "pass": true,
+   "mass": 35.285,
+   "failed": []
+  },
+  {
+   "ref": "solid_square",
+   "params": {
+    "b": 13.7812
+   },
+   "pass": false,
+   "mass": 33.065,
+   "failed": [
+    "physics:twist:pin"
+   ]
+  },
+  {
+   "ref": "solid_square",
+   "params": {
+    "b": 14.0469
+   },
+   "pass": false,
+   "mass": 34.167,
+   "failed": [
+    "physics:twist:pin"
+   ]
+  },
+  {
+   "ref": "solid_square",
+   "params": {
+    "b": 14.1797
+   },
+   "pass": true,
+   "mass": 34.724,
+   "failed": []
+  },
+  {
+   "ref": "solid_square",
+   "params": {
+    "b": 14.2
+   },
+   "pass": true,
+   "mass": 34.809,
+   "failed": []
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "best": [
+  3.745,
+  "counterbored_cap",
+  {}
+ ],
+ "log": [
+  {
+   "ref": "counterbored_cap",
+   "params": {},
+   "pass": true,
+   "mass": 3.745
+  }
+ ]
+}

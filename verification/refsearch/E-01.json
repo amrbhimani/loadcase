@@ -1,0 +1,110 @@
+{
+ "best": [
+  3.299,
+  "flat_strap",
+  {
+   "t": 1.35
+  }
+ ],
+ "log": [
+  {
+   "ref": "flat_strap",
+   "params": {
+    "t": 4.0
+   },
+   "pass": true,
+   "mass": 9.775,
+   "failed": []
+  },
+  {
+   "ref": "flat_strap",
+   "params": {
+    "t": 0.6
+   },
+   "pass": false,
+   "mass": 1.466,
+   "failed": [
+    "physics:peak_stress_kt",
+    "printability:min_wall"
+   ]
+  },
+  {
+   "ref": "flat_strap",
+   "params": {
+    "t": 2.3
+   },
+   "pass": true,
+   "mass": 5.621,
+   "failed": []
+  },
+  {
+   "ref": "flat_strap",
+   "params": {
+    "t": 1.45
+   },
+   "pass": true,
+   "mass": 3.543,
+   "failed": []
+  },
+  {
+   "ref": "flat_strap",
+   "params": {
+    "t": 1.025
+   },
+   "pass": false,
+   "mass": 2.505,
+   "failed": [
+    "physics:peak_stress_kt"
+   ]
+  },
+  {
+   "ref": "flat_strap",
+   "params": {
+    "t": 1.2375
+   },
+   "pass": false,
+   "mass": 3.024,
+   "failed": [
+    "physics:peak_stress_kt"
+   ]
+  },
+  {
+   "ref": "flat_strap",
+   "params": {
+    "t": 1.3438
+   },
+   "pass": false,
+   "mass": 3.284,
+   "failed": [
+    "physics:peak_stress_kt"
+   ]
+  },
+  {
+   "ref": "flat_strap",
+   "params": {
+    "t": 1.3969
+   },
+   "pass": true,
+   "mass": 3.414,
+   "failed": []
+  },
+  {
+   "ref": "flat_strap",
+   "params": {
+    "t": 1.3703
+   },
+   "pass": true,
+   "mass": 3.349,
+   "failed": []
+  },
+  {
+   "ref": "flat_strap",
+   "params": {
+    "t": 1.35
+   },
+   "pass": true,
+   "mass": 3.299,
+   "failed": []
+  }
+ ]
+}

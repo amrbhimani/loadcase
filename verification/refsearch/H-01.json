@@ -1,0 +1,216 @@
+{
+ "best": [
+  25.473,
+  "add_top_flange",
+  {
+   "bf": 13.4
+  }
+ ],
+ "log": [
+  {
+   "ref": "add_top_flange",
+   "params": {
+    "bf": 30.0
+   },
+   "pass": true,
+   "mass": 30.248,
+   "failed": []
+  },
+  {
+   "ref": "add_top_flange",
+   "params": {
+    "bf": 2.0
+   },
+   "pass": false,
+   "mass": 22.193,
+   "failed": [
+    "physics:lateral_torsional_buckling"
+   ]
+  },
+  {
+   "ref": "add_top_flange",
+   "params": {
+    "bf": 16.0
+   },
+   "pass": true,
+   "mass": 26.221,
+   "failed": []
+  },
+  {
+   "ref": "add_top_flange",
+   "params": {
+    "bf": 9.0
+   },
+   "pass": false,
+   "mass": 24.207,
+   "failed": [
+    "physics:lateral_torsional_buckling"
+   ]
+  },
+  {
+   "ref": "add_top_flange",
+   "params": {
+    "bf": 12.5
+   },
+   "pass": false,
+   "mass": 25.214,
+   "failed": [
+    "physics:lateral_torsional_buckling"
+   ]
+  },
+  {
+   "ref": "add_top_flange",
+   "params": {
+    "bf": 14.25
+   },
+   "pass": true,
+   "mass": 25.717,
+   "failed": []
+  },
+  {
+   "ref": "add_top_flange",
+   "params": {
+    "bf": 13.375
+   },
+   "pass": false,
+   "mass": 25.465,
+   "failed": [
+    "physics:lateral_torsional_buckling"
+   ]
+  },
+  {
+   "ref": "add_top_flange",
+   "params": {
+    "bf": 13.8125
+   },
+   "pass": true,
+   "mass": 25.591,
+   "failed": []
+  },
+  {
+   "ref": "add_top_flange",
+   "params": {
+    "bf": 13.5938
+   },
+   "pass": true,
+   "mass": 25.528,
+   "failed": []
+  },
+  {
+   "ref": "add_top_flange",
+   "params": {
+    "bf": 13.4844
+   },
+   "pass": true,
+   "mass": 25.497,
+   "failed": []
+  },
+  {
+   "ref": "add_top_flange",
+   "params": {
+    "bf": 13.4
+   },
+   "pass": true,
+   "mass": 25.473,
+   "failed": []
+  },
+  {
+   "ref": "thicker_rib",
+   "params": {
+    "t": 6.0
+   },
+   "pass": true,
+   "mass": 53.723,
+   "failed": []
+  },
+  {
+   "ref": "thicker_rib",
+   "params": {
+    "t": 1.6
+   },
+   "pass": false,
+   "mass": 22.078,
+   "failed": [
+    "physics:lateral_torsional_buckling"
+   ]
+  },
+  {
+   "ref": "thicker_rib",
+   "params": {
+    "t": 3.8
+   },
+   "pass": true,
+   "mass": 37.9,
+   "failed": []
+  },
+  {
+   "ref": "thicker_rib",
+   "params": {
+    "t": 2.7
+   },
+   "pass": false,
+   "mass": 29.989,
+   "failed": [
+    "physics:lateral_torsional_buckling"
+   ]
+  },
+  {
+   "ref": "thicker_rib",
+   "params": {
+    "t": 3.25
+   },
+   "pass": true,
+   "mass": 33.945,
+   "failed": []
+  },
+  {
+   "ref": "thicker_rib",
+   "params": {
+    "t": 2.975
+   },
+   "pass": true,
+   "mass": 31.967,
+   "failed": []
+  },
+  {
+   "ref": "thicker_rib",
+   "params": {
+    "t": 2.8375
+   },
+   "pass": true,
+   "mass": 30.978,
+   "failed": []
+  },
+  {
+   "ref": "thicker_rib",
+   "params": {
+    "t": 2.7688
+   },
+   "pass": false,
+   "mass": 30.484,
+   "failed": [
+    "physics:lateral_torsional_buckling"
+   ]
+  },
+  {
+   "ref": "thicker_rib",
+   "params": {
+    "t": 2.8031
+   },
+   "pass": false,
+   "mass": 30.731,
+   "failed": [
+    "physics:lateral_torsional_buckling"
+   ]
+  },
+  {
+   "ref": "thicker_rib",
+   "params": {
+    "t": 2.85
+   },
+   "pass": true,
+   "mass": 31.068,
+   "failed": []
+  }
+ ]
+}

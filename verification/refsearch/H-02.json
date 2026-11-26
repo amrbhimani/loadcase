@@ -1,0 +1,112 @@
+{
+ "best": [
+  4.446,
+  "extended_end",
+  {
+   "e": 8.25
+  }
+ ],
+ "log": [
+  {
+   "ref": "extended_end",
+   "params": {
+    "e": 10.0
+   },
+   "pass": true,
+   "mass": 4.55,
+   "failed": []
+  },
+  {
+   "ref": "extended_end",
+   "params": {
+    "e": 4.0
+   },
+   "pass": false,
+   "mass": 4.193,
+   "failed": [
+    "physics:edge_distance:bolt",
+    "physics:tear_out:bolt"
+   ]
+  },
+  {
+   "ref": "extended_end",
+   "params": {
+    "e": 7.0
+   },
+   "pass": false,
+   "mass": 4.371,
+   "failed": [
+    "physics:edge_distance:bolt"
+   ]
+  },
+  {
+   "ref": "extended_end",
+   "params": {
+    "e": 8.5
+   },
+   "pass": true,
+   "mass": 4.46,
+   "failed": []
+  },
+  {
+   "ref": "extended_end",
+   "params": {
+    "e": 7.75
+   },
+   "pass": false,
+   "mass": 4.416,
+   "failed": [
+    "physics:edge_distance:bolt"
+   ]
+  },
+  {
+   "ref": "extended_end",
+   "params": {
+    "e": 8.125
+   },
+   "pass": false,
+   "mass": 4.438,
+   "failed": [
+    "physics:edge_distance:bolt"
+   ]
+  },
+  {
+   "ref": "extended_end",
+   "params": {
+    "e": 8.3125
+   },
+   "pass": true,
+   "mass": 4.449,
+   "failed": []
+  },
+  {
+   "ref": "extended_end",
+   "params": {
+    "e": 8.2188
+   },
+   "pass": false,
+   "mass": 4.444,
+   "failed": [
+    "physics:edge_distance:bolt"
+   ]
+  },
+  {
+   "ref": "extended_end",
+   "params": {
+    "e": 8.2656
+   },
+   "pass": true,
+   "mass": 4.447,
+   "failed": []
+  },
+  {
+   "ref": "extended_end",
+   "params": {
+    "e": 8.25
+   },
+   "pass": true,
+   "mass": 4.446,
+   "failed": []
+  }
+ ]
+}
