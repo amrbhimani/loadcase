@@ -1,9 +1,9 @@
 {
  "best": [
-  29.396,
+  29.102,
   "diamond_cavity_square",
   {
-   "b": 15.2,
+   "b": 15.1,
    "tw": 1.2
   }
  ],
@@ -115,11 +115,11 @@
   {
    "ref": "diamond_cavity_square",
    "params": {
-    "b": 15.15,
+    "b": 15.0,
     "tw": 1.2
    },
    "pass": false,
-   "mass": 29.249,
+   "mass": 28.811,
    "failed": [
     "physics:twist:pin"
    ]
@@ -127,11 +127,23 @@
   {
    "ref": "diamond_cavity_square",
    "params": {
-    "b": 15.2,
+    "b": 15.05,
+    "tw": 1.2
+   },
+   "pass": false,
+   "mass": 28.956,
+   "failed": [
+    "physics:twist:pin"
+   ]
+  },
+  {
+   "ref": "diamond_cavity_square",
+   "params": {
+    "b": 15.1,
     "tw": 1.2
    },
    "pass": true,
-   "mass": 29.396,
+   "mass": 29.102,
    "failed": []
   },
   {
@@ -241,6 +253,30 @@
   {
    "ref": "diamond_cavity_square",
    "params": {
+    "b": 14.75,
+    "tw": 1.6
+   },
+   "pass": false,
+   "mass": 29.225,
+   "failed": [
+    "physics:twist:pin"
+   ]
+  },
+  {
+   "ref": "diamond_cavity_square",
+   "params": {
+    "b": 14.8,
+    "tw": 1.6
+   },
+   "pass": false,
+   "mass": 29.374,
+   "failed": [
+    "physics:twist:pin"
+   ]
+  },
+  {
+   "ref": "diamond_cavity_square",
+   "params": {
     "b": 14.85,
     "tw": 1.6
    },
@@ -343,10 +379,32 @@
   {
    "ref": "solid_square",
    "params": {
-    "b": 14.2
+    "b": 14.05
+   },
+   "pass": false,
+   "mass": 34.18,
+   "failed": [
+    "physics:twist:pin"
+   ]
+  },
+  {
+   "ref": "solid_square",
+   "params": {
+    "b": 14.1
+   },
+   "pass": false,
+   "mass": 34.389,
+   "failed": [
+    "physics:twist:pin"
+   ]
+  },
+  {
+   "ref": "solid_square",
+   "params": {
+    "b": 14.15
    },
    "pass": true,
-   "mass": 34.809,
+   "mass": 34.599,
    "failed": []
   }
  ]

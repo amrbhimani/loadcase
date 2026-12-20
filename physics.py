@@ -170,14 +170,28 @@ def _match(r, regs):
     return best
 
 
+TAPER_LIMIT = math.radians(35.0)   # steepest surface that is still treated as a taper
+
+
 def _region_slopes(data):
-    """For each region: inclination of its centroid path (alpha_c) and of its boundary (alpha_s), from
-    the matched region at the neighbouring stations. One-sided slopes are combined with min() so a
-    step (flange -> arm) is not mistaken for a taper."""
+    """For each region: inclination of its centroid path (alpha_c), of its boundary (alpha_s) and of the
+    region as a whole (alpha_m: both edges of its bounding box moving the same way), from the matched region
+    at the neighbouring stations. One-sided slopes are combined with min() so a step (flange -> arm) is not
+    mistaken for a taper.
+
+    Stress factor: sigma_x / cos^2(alpha) is the stress along a traction-free fibre inclined at alpha. That is
+    exact for an inclined member and conservative for a tapered one (Michell's wedge solution gives a surface
+    stress of 0.97, 0.91, 0.80, 0.73 times this estimate at 10, 20, 30, 35 degrees). A surface steeper than
+    TAPER_LIMIT on a member that is not itself inclined (a fillet, a haunch, a chamfer, a rounded end) is a
+    section change, as a step is: its stiffness factor uses the member's own lean (alpha_m), not the centroid
+    jump, and its stress factor is held at the TAPER_LIMIT value, 1.49, which stays above the
+    wedge result up to about 60 degrees; steeper than that the surface is close to a step, which carries no
+    factor. Before grader 2.1 the factor kept growing (58x on an 82 degree fillet run-out) and such a surface
+    failed outright wherever the stress passed 30% of the allowable."""
     n = len(data)
     for i, d in enumerate(data):
         for r in d["regs"]:
-            sl_c, sl_s = [], []
+            sl_c, sl_s, sl_m = [], [], []
             for j in (i - 1, i + 1):
                 if j < 0 or j >= n:
                     continue
@@ -185,14 +199,24 @@ def _region_slopes(data):
                 ds = abs(data[j]["s"] - d["s"])
                 if q is None or ds < 0.01:
                     continue
+                dlo, dhi = q["lo"] - r["lo"], q["hi"] - r["hi"]
                 sl_c.append(np.abs(q["c"] - r["c"]).max() / ds)
-                sl_s.append(max(np.abs(q["lo"] - r["lo"]).max(), np.abs(q["hi"] - r["hi"]).max()) / ds)
+                sl_s.append(max(np.abs(dlo).max(), np.abs(dhi).max()) / ds)
+                sl_m.append(float(np.where(dlo * dhi > 0, np.minimum(np.abs(dlo), np.abs(dhi)), 0.0).max()) / ds)
             c = min(sl_c) if sl_c else 0.0
             sfc = min(sl_s) if sl_s else 0.0
             r["alpha_c"] = math.atan(c)
             r["alpha_s"] = math.atan(sfc)
-            r["kfac"] = math.cos(r["alpha_c"]) ** 4      # axial/bending stiffness of an inclined member
-            r["sfac"] = 1.0 / math.cos(max(r["alpha_c"], r["alpha_s"])) ** 2   # stress along the inclined fibre
+            r["alpha_m"] = math.atan(min(sl_m) if sl_m else 0.0)
+            a = max(r["alpha_c"], r["alpha_s"])
+            r["section_change"] = a > TAPER_LIMIT and r["alpha_m"] <= TAPER_LIMIT
+            if r["section_change"]:
+                a = TAPER_LIMIT
+            r["alpha_v"] = a                             # angle behind the stress factor and the validity check
+            # axial/bending stiffness of an inclined member; at a section change the centroid jumps because the
+            # section grows on one side, not because the member leans, so only the member's own lean counts
+            r["kfac"] = math.cos(r["alpha_m"] if r["section_change"] else r["alpha_c"]) ** 4
+            r["sfac"] = 1.0 / math.cos(a) ** 2           # stress along the inclined fibre
 
 
 def weights(svals, s0, s1):
@@ -289,6 +313,20 @@ def beam_analysis(solid, cfg, mat, up, sf, duration, notes):
     data = slice_member(solid, axis, s0, s1, cfg.get("step", 1.0))
     if not data:
         return {"beam_section": {"ok": False, "note": "no material along the span"}}, {}
+    # s_end is only how far the grader looks (usually the envelope). The part has to reach the last load,
+    # support or measured point, and may stop anywhere after it: empty stations beyond that point are dropped.
+    need = [s0] + [sup[x] for x in ("a", "b") if x in sup]
+    for L in cfg.get("loads", []):
+        need += [L[x] for x in ("s", "a", "b") if x in L]
+    need += [x["s"] for x in cfg.get("deflections", []) + cfg.get("twists", [])]
+    if "stiffness" in cfg:
+        need.append(cfg["stiffness"]["s"])
+    s_need = max(need)
+    n_all = len(data)
+    while len(data) > 1 and not data[-1]["regs"] and data[-1]["s"] > s_need + 1e-6:
+        data.pop()
+    if len(data) < n_all:
+        s1 = data[-1]["s"]
     sv = np.array([d["s"] for d in data])
     wts = weights(sv, s0, s1)
     checks, diag = {}, {}
@@ -401,7 +439,8 @@ def beam_analysis(solid, cfg, mat, up, sf, duration, notes):
                 sl = 0.0
             al = math.atan(sl)
             for _, rg in ch:
-                rg["alpha_c"] = rg["alpha_s"] = al
+                rg["alpha_c"] = rg["alpha_s"] = rg["alpha_m"] = rg["alpha_v"] = al
+                rg["section_change"] = False
                 rg["kfac"] = math.cos(al) ** 4
                 rg["sfac"] = 1.0 / math.cos(al) ** 2
 
@@ -632,14 +671,15 @@ def beam_analysis(solid, cfg, mat, up, sf, duration, notes):
             base = -(pts - d["c"]) @ np.linalg.inv(d["S"]) @ mloc[i]
         return base * r.get("kfac", 1.0) * r.get("sfac", 1.0)
 
-    taper_hot = 0.0
+    taper_hot, n_change = 0.0, 0
     for i, d in enumerate(data):
         if d["A"] <= 0:
             continue
         for ridx in d["use"]:
             r = d["regs"][ridx]
-            tap = math.degrees(max(r.get("alpha_s", 0), r.get("alpha_c", 0)))
-            max_taper = max(max_taper, tap)
+            max_taper = max(max_taper, math.degrees(max(r.get("alpha_s", 0), r.get("alpha_c", 0))))
+            tap = math.degrees(r.get("alpha_v", max(r.get("alpha_s", 0), r.get("alpha_c", 0))))
+            n_change += bool(r.get("section_change"))
             sig = region_sigma(i, r, r["T"].reshape(-1, 2))
             if np.abs(sig).max() > 0.3 * sig_t_allow:
                 taper_hot = max(taper_hot, tap)
@@ -656,13 +696,22 @@ def beam_analysis(solid, cfg, mat, up, sf, duration, notes):
     checks["shear"] = {"ok": (tau_t_max + tau_v_max) <= tau_allow, "value": round(tau_t_max + tau_v_max, 3),
                        "limit": round(tau_allow, 3), "unit": "MPa"}
     diag["max_taper_deg"] = round(max_taper, 1)
+    diag["section_change_regions"] = n_change   # surfaces over 35 deg treated as section changes (factor held at 1.49)
     diag["runs"] = [{"s": [round(sv[r['i0']], 2), round(sv[r['i1']], 2)], "members": r["nmem"]} for r in run_info]
     diag["n_stations"] = n
     diag["sig_t_allow"] = round(sig_t_allow, 3)
     # validity limits of beam theory
     if taper_hot > 35.0:
         checks["beam_validity"] = {"ok": False, "value": round(taper_hot, 1), "limit": 35.0,
-                                   "note": "surface taper beyond beam-theory validity; FEA hook disabled -> conservative fail"}
+                                   "note": "member inclined beyond beam-theory validity; FEA hook disabled -> conservative fail"}
+    # notches: a section change whose outline dips and rises again (a V or rounded groove cut into a face) is a
+    # notch, and beam theory has no Kt for notches in bending, so a stressed notch still fails conservatively, as
+    # every steep surface did in grader 2.0. Fillets, haunches and chamfers only grow or shrink the outline one way.
+    notch = notch_in_beam(data, lambda i, r: region_sigma(i, r, r["T"].reshape(-1, 2)), 0.3 * sig_t_allow)
+    if notch is not None:
+        checks["beam_validity"] = {"ok": False, "value": notch["depth"], "limit": 0.05, "unit": "mm",
+                                   "note": f"notch {notch['depth']:.2f} mm deep at s = {notch['s']:.2f} under stress: no "
+                                           "closed-form Kt for notches in bending; FEA hook disabled -> conservative fail"}
     # ---- holes inside the span: Kt on local bending stress
     def stress_pts(i, pts):
         d = data[i]
@@ -699,6 +748,40 @@ def beam_analysis(solid, cfg, mat, up, sf, duration, notes):
     diag["_data"] = data
     diag["_actual"] = actual
     return checks, diag
+
+
+def notch_in_beam(data, sigma_of, sig_hot, tol=0.05):
+    """First stressed notch along the member, or None. A run of stations with steep section-change regions (gaps of
+    up to 1 mm allowed, since the bottom of a V reads flat) is a notch when, over the run and one station either side, the outline's upper edge dips below both ends (or the
+    lower edge rises above both) by more than tol, in either section direction. Holes do not move the outline."""
+    n = len(data)
+    lo = np.array([np.min([r["lo"] for r in d["regs"]], axis=0) if d["regs"] else [np.nan, np.nan] for d in data])
+    hi = np.array([np.max([r["hi"] for r in d["regs"]], axis=0) if d["regs"] else [np.nan, np.nan] for d in data])
+    steep = [any(r.get("section_change") for r in d["regs"]) for d in data]
+    i = 0
+    while i < n:
+        if not steep[i]:
+            i += 1
+            continue
+        j = i
+        while True:   # extend over steep stations, and over gaps of up to 1 mm (the bottom of a V reads flat)
+            nxt = next((m for m in range(j + 1, n) if steep[m]), None)
+            if nxt is None or data[nxt]["s"] - data[j]["s"] > 1.0 + 1e-9:
+                break
+            j = nxt
+        a, b = max(i - 1, 0), min(j + 1, n - 1)
+        for k in range(2):
+            dip = min(hi[a, k], hi[b, k]) - np.nanmin(hi[a:b + 1, k])
+            rise = np.nanmax(lo[a:b + 1, k]) - max(lo[a, k], lo[b, k])
+            depth = max(dip, rise)
+            if depth > tol:
+                hot = max((float(np.abs(sigma_of(m, r)).max()) for m in range(i, j + 1) for r in data[m]["regs"]
+                           if r.get("section_change")), default=0.0)
+                if hot > sig_hot:
+                    m = int(np.nanargmin(hi[a:b + 1, k]) if dip >= rise else np.nanargmax(lo[a:b + 1, k])) + a
+                    return {"depth": round(float(depth), 3), "s": float(data[m]["s"])}
+        i = j + 1
+    return None
 
 
 def hole_kt_in_beam(solid, data, cfg, stress_pts, axis, s0, s1, notes):
@@ -1035,48 +1118,48 @@ def tension_analysis(solid, cfg, mat, up, sf_default, duration, notes):
 
 
 def shoulder_peak(solid, data, axis, P, notes):
-    """Find width steps along a flat bar; fillet radius from the concave cylindrical faces at the step
-    (sharp corners count as r = 0.2 mm, about half the nozzle width)."""
+    """Find width steps along a flat bar. The fillet radius is the smallest re-entrant radius of the outline
+    between the narrow stretch and the full width, read on the mid-thickness section (geom.concave_radii), so
+    arcs, splines, ellipses and fine polylines all count as the transition they draw. A sharp corner counts as
+    r = 0.2 mm, about half the nozzle width. Using the smallest local radius in the stepped-bar chart is
+    conservative for a transition that is gentler than a circular fillet."""
     k = geom.AX[axis]
     uv = geom.PERP[axis]
     sv = np.array([d["s"] for d in data])
-    A = np.array([sum(r["A"] for r in d["regs"]) for d in data])
     # width (u extent) and thickness (v extent) per station
-    W = np.array([max(r["hi"][0] for r in d["regs"]) - min(r["lo"][0] for r in d["regs"]) for d in data])
-    Th = np.array([max(r["hi"][1] for r in d["regs"]) - min(r["lo"][1] for r in d["regs"]) for d in data])
-    fillets = []
-    from OCP.BRepAdaptor import BRepAdaptor_Surface
-    for f in solid.Faces():
-        if f.geomType() != "CYLINDER":
-            continue
-        cyl = BRepAdaptor_Surface(f.wrapped).Cylinder()
-        ax = cyl.Axis().Direction()
-        dv = np.array([ax.X(), ax.Y(), ax.Z()])
-        if abs(dv[k]) > 0.1:
-            continue
-        loc = cyl.Axis().Location()
-        cen = np.array([loc.X(), loc.Y(), loc.Z()])
-        # concave fillet: the axis line lies outside material
-        if geom.inside(solid, cen + dv * 0.0):
-            continue
-        b = f.BoundingBox()
-        lo, hi = (b.xmin, b.ymin, b.zmin), (b.xmax, b.ymax, b.zmax)
-        fillets.append((lo[k], hi[k], cyl.Radius()))
+    Ulo = np.array([min(r["lo"][0] for r in d["regs"]) for d in data])
+    Uhi = np.array([max(r["hi"][0] for r in d["regs"]) for d in data])
+    Vlo = np.array([min(r["lo"][1] for r in d["regs"]) for d in data])
+    Vhi = np.array([max(r["hi"][1] for r in d["regs"]) for d in data])
+    W, Th = Uhi - Ulo, Vhi - Vlo
     out = []
     Wmin = W.min()
     narrow = W < Wmin + 0.05
     if narrow.all():
         return out
-    # each transition from wide to narrow region
+    D = W.max()
+    d = Wmin
+    wide = W > D - 0.05
     idx_n = np.where(narrow)[0]
+    jn = int(idx_n[len(idx_n) // 2])
+    u_mid = (Ulo[jn] + Uhi[jn]) / 2
+    v_mid = (Vlo[jn] + Vhi[jn]) / 2
+    thick_axis = "xyz"[uv[1]]
+    radii = geom.concave_radii(solid, thick_axis, v_mid)
+    # each transition from wide to narrow region
     for side, j in (("low", idx_n.min()), ("high", idx_n.max())):
         if (side == "low" and j == 0) or (side == "high" and j == len(W) - 1):
             continue
-        D = W.max()
-        d = Wmin
         s_step = sv[j]
-        rs = [r for (a, b2, r) in fillets if a - 0.5 <= s_step + (0 if side == "low" else 0) <= b2 + 0.5 or abs(a - s_step) < r + 1 or abs(b2 - s_step) < r + 1]
-        r = max(rs) if rs else 0.2
+        if side == "low":
+            w_idx = [i for i in range(j) if wide[i]]
+            s_wide = sv[max(w_idx)] if w_idx else sv[0]
+        else:
+            w_idx = [i for i in range(j + 1, len(W)) if wide[i]]
+            s_wide = sv[min(w_idx)] if w_idx else sv[-1]
+        z0, z1 = min(s_step, s_wide) - 0.5, max(s_step, s_wide) + 0.5
+        rs = [r for (p, r) in radii if z0 <= p[k] <= z1 and abs(p[uv[0]] - u_mid) >= d / 2 - 0.05]
+        r = max(min(rs), 0.2) if rs else 0.2
         Kt = kt_shoulder_tension(D, d, r)
         t = Th[j]
         out.append({"D": round(D, 3), "d": round(d, 3), "r": round(r, 3), "Kt": round(Kt, 3),
@@ -1101,8 +1184,8 @@ def joint_analysis(solid, j, hole_meas, mat, up, sf, duration):
         e = hits[1]
     else:
         e = hits[0] if hits else 0.0
-    from protocol import RULES
-    checks[f"edge_distance:{j['hole']}"] = {"ok": e >= RULES["edge_min"] * d, "value": round(e, 3),
+    from protocol import MEAS_TOL, RULES
+    checks[f"edge_distance:{j['hole']}"] = {"ok": e >= RULES["edge_min"] * d - MEAS_TOL, "value": round(e, 3),
                                             "limit": round(RULES["edge_min"] * d, 3), "unit": "mm"}
     kd = mat["k_sustained"] if duration == "sustained" else mat["k_short"]
     br = P / (d * t)

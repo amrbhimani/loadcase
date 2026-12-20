@@ -121,7 +121,10 @@ def main():
             logdir = HERE / ("private" if Path(path).parent.name == "private" else "") / "verification" / "refsearch"
             logdir.mkdir(parents=True, exist_ok=True)
             (logdir / f"{stem}.json").write_text(json.dumps({"best": best, "log": log}, indent=1, default=str))
-            if best:
+            if best and best[0] is None:
+                # infeasible item: its reference is a design card with no part, so there is no mass to write
+                print(f"{stem}: infeasible item, reference card passes; m_ref_g unchanged  [{len(log)} grades]", flush=True)
+            elif best:
                 write_back(path, best)
                 print(f"{stem}: m_ref = {best[0]:.3f} g  ({best[1]} {best[2]})  [{len(log)} grades]", flush=True)
             else:
