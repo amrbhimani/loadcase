@@ -39,7 +39,7 @@ from protocol import (ALLOWED_PRINT_UP, BINDING, FAILURE_MODES, MATERIAL, MEAS_T
 
 WORKER = HERE / "sandbox_worker.py"
 PY = sys.executable
-GRADER_VERSION = "2.1.0"
+GRADER_VERSION = "2.1.1"
 TIMEOUT_S = 120
 MEM_MB = 3000
 
